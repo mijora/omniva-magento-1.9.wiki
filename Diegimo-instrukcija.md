@@ -1,3 +1,4 @@
+# Omniva Modulio Magento 1.9 sistemai diegimo ir naudojimosi instrukcijos.
 * 	Išpakuoti archyvo turinį į magento „root“ direktoriją.
 * 	Atsidaryti magento backend.
 * 	Nueiti  System->Configuration
@@ -6,3 +7,8 @@
 * 	Išsaugoti
 * 	Nueiti  System->Cache managament
 * 	Pasirinkti įjungtus „Cache tipus“ ir atnaujinti „refresh“
+
+# Konfiguracija
+
+* Po sėkmingo instaliavimo, modulio konfiguravimo langas turėtų atsirasti prie System->Configuration->Shipping Methods.
+![](https://mijora.ams3.digitaloceanspaces.com/mg1.png)
