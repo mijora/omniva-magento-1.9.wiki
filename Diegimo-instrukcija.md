@@ -17,7 +17,7 @@
 * 	Nueiti  System->Cache managament
 * 	Pasirinkti įjungtus „Cache tipus“ ir atnaujinti „refresh“
 
-# Konfiguracija
+### Konfiguracija
 
 * Po sėkmingo instaliavimo, modulio konfiguravimo langas turėtų atsirasti prie System->Configuration->Shipping Methods.
 ![](https://mijora.ams3.digitaloceanspaces.com/mg1.png)
