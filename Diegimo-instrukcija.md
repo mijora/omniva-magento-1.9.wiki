@@ -1,4 +1,13 @@
 # Omniva Modulio Magento 1.9 sistemai diegimo ir naudojimosi instrukcijos.
+
+### Diegimui reikmenys 
+
+* ftp, ar susieta programinė įranga, leidžianti pasiekti serverį ir jame esančius parduotuvės failus (FileZilla,WinSCP ar kitos.) 
+* OmnivaLT  įskiepis (zip formatu) 
+* Opencart administratoriaus teises (įdiegti, redaguoti puslapio prieinamumą ir taip toliau)
+
+### Diegimo instrukcijos
+
 * 	Išpakuoti archyvo turinį į magento „root“ direktoriją.
 * 	Atsidaryti magento backend.
 * 	Nueiti  System->Configuration
