@@ -1,3 +1,5 @@
+[Naudojimosi video](https://mijora.ams3.digitaloceanspaces.com/Magento%201.9%202018%20geras.webm)
+
 * Po užpildyto nustatymo lango ir aktyvinimo, kad būtų matomas, iš vartotojų pusės aplinkos, renkantis siuntimo būdą, turėtų matytis Omniva siuntimo būdai. Jeigu nesimato, patikrinkite ar gavimo šalis yra Lietuva, latvija arba Estija.
 
 ![](https://mijora.ams3.digitaloceanspaces.com/mg2.png)
